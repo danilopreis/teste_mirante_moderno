@@ -1,7 +1,7 @@
-vendas-cli-turbo
+vendas-cli-moderno
 =================
 
-Versão turbinada do vendas-cli, usando pandas.
+Versão moderna do vendas-cli, usando pandas.
 
 Instalação (recomenda-se criar um venv):
     pip install -r requirements.txt
